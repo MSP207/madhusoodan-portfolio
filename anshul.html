@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Madhusoodan Pal | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080808;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101010;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #d6ae63;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d6ae63;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+    radial-gradient(ellipse at 80% 40%, #332713, #080808 65%);
+}
+
+.tag {
+    color: #d6ae63;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 78px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #d6ae63;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+    line-height: 2;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #d6ae63;
+    color: #080808;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 90px 10%;
+    scroll-margin-top: 75px;
+}
+
+h2 {
+    font-size: 36px;
+    margin: 20px 0 30px;
+}
+
+.gold {
+    color: #d6ae63;
+}
+
+/* ABOUT */
+
+.about p {
+    color: #aaa;
+    line-height: 2.1;
+    max-width: 850px;
+    font-size: 15px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #141414;
+    border: 1px solid #292929;
+    padding: 30px;
+    border-radius: 12px;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d6ae63;
+    box-shadow: 0 10px 30px #d6ae6315;
+}
+
+.card h3 {
+    color: #d6ae63;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* SOCIAL LINKS */
+
+.social {
+    margin-top: 18px;
+}
+
+.social a {
+    color: #d6ae63;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.social a:hover {
+    color: white;
+}
+
+/* CONTACT */
+
+.contact .card {
+    max-width: 650px;
+}
+
+.contact .card p {
+    margin: 15px 0;
+    word-break: break-word;
+}
+
+.contact a {
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #111;
+    color: #888;
+    border-top: 1px solid #292929;
+}
+
+footer span {
+    color: #d6ae63;
+}
+
+/* ANIMATION */
+
+.hero > div {
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 7%;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">MP.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#creative">Creative</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div>
+
+        <div class="tag">WELCOME TO MY WORLD</div>
+
+        <h1>
+            I'm <span>Madhusoodan<br>Pal</span>
+        </h1>
+
+        <p>
+            Student | Creative Writer | Web Designing Enthusiast
+
+            <br><br>
+
+            I believe in expressing emotions through words,
+            learning new skills and creating something meaningful.
+            Welcome to my personal portfolio website.
+        </p>
+
+        <a href="#about" class="btn">
+            Explore My World →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="tag">WHO AM I?</div>
+
+    <h2>
+        About <span class="gold">Me</span>
+    </h2>
+
+    <p>
+        Hello! My name is
+        <b class="gold">Madhusoodan Pal</b>.
+
+        I am a student pursuing B.Sc. and O Level.
+
+        I am passionate about technology, creativity
+        and writing.
+
+        I enjoy learning new things, improving my skills
+        and expressing my thoughts through poetry.
+
+        <br><br>
+
+        I love writing poems and sharing them with people
+        through my YouTube channel and Instagram account.
+
+        My dream is to combine creativity and technology
+        to create something unique and inspiring.
+
+        <br><br>
+
+        <b class="gold">
+            Think Creative. Speak Through Words. Dream Big.
+        </b>
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="tag">MY QUALIFICATION</div>
+
+    <h2>
+        My <span class="gold">Education</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎓 B.Sc.</h3>
+            <p>
+                Currently pursuing Bachelor of Science.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💻 O Level</h3>
+            <p>
+                Studying computer education and developing
+                technical knowledge.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="tag">WHAT I CAN DO</div>
+
+    <h2>
+        My <span class="gold">Skills</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>01. Advanced Excel</h3>
+            <p>
+                Working with spreadsheets, data management
+                and advanced Excel tools.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. Web Designing</h3>
+            <p>
+                Interested in designing beautiful,
+                modern and responsive websites.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Poetry Writing</h3>
+            <p>
+                Writing poems that express feelings,
+                thoughts and emotions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. Content Creation</h3>
+            <p>
+                Creating and sharing creative content
+                on YouTube and Instagram.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CREATIVE WORLD -->
+
+<section id="creative">
+
+    <div class="tag">MY CREATIVE WORLD</div>
+
+    <h2>
+        Words Have <span class="gold">Power</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>✍ Poetry & Shayari</h3>
+
+            <p>
+                I love writing poems and shayari.
+                I express my feelings, emotions
+                and thoughts through words.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎙 SIRF AWAZ</h3>
+
+            <p>
+                My YouTube channel where I share
+                poetry, voice and creative content.
+            </p>
+
+            <div class="social">
+                <a href="https://www.youtube.com/@Sirf_Awaz"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My YouTube Channel →
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>📸 Instagram</h3>
+
+            <p>
+                Follow my creative journey and
+                explore my latest poetry and posts.
+            </p>
+
+            <div class="social">
+                <a href="https://www.instagram.com/sirf_awaz09/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Follow @sirf_awaz09 →
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="tag">LET'S CONNECT</div>
+
+    <h2>
+        Contact <span class="gold">Me</span>
+    </h2>
+
+    <div class="card">
+
+        <p>
+            📱 Phone:
+            <a class="gold" href="tel:+918791408328">
+                8791408328
+            </a>
+        </p>
+
+        <p>
+            ✉ Email 1:
+            <a class="gold"
+               href="mailto:a27594941@gmail.com">
+                a27594941@gmail.com
+            </a>
+        </p>
+
+        <p>
+            ✉ Email 2:
+            <a class="gold"
+               href="mailto:ap5336394@gmail.com">
+                ap5336394@gmail.com
+            </a>
+        </p>
+
+        <a href="mailto:a27594941@gmail.com"
+           class="btn">
+            Send Me an Email →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 <span>Madhusoodan Pal</span>
+        | All Rights Reserved.
+    </p>
+
+    <p style="margin-top:10px;">
+        Creating with Words & Passion ❤️
+    </p>
+
+    <p style="margin-top:10px;">
+        YouTube: <span>SIRF AWAZ</span>
+        |
+        Instagram: <span>@sirf_awaz09</span>
+    </p>
+
+</footer>
+
+</body>
+</html>
